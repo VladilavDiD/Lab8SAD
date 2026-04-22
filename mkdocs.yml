@@ -26,6 +26,11 @@ nav:
     - Матриця простежуваності: quality/traceability-matrix.md
   - Для розробників:
     - Онбординг: developer/onboarding.md
+  - Документація (ЛР-9):
+    - Контракт API: api-contract.md
+    - UI Документація: storybook-ui.md
+    - CI/CD: ci-cd-docs.md
+    - Definition of Done: definition-of-done.md
 
 markdown_extensions:
   - tables
