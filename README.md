@@ -12,6 +12,10 @@
 | Стратегія тестування | [quality/test-strategy.md](quality/test-strategy.md) | Рівні тестування, інструменти |
 | Матриця простежуваності | [quality/traceability-matrix.md](quality/traceability-matrix.md) | Зв'язок вимог і тест-кейсів |
 | Онбординг розробника | [developer/onboarding.md](developer/onboarding.md) | Налаштування середовища розробки |
+| Документація (ЛР-9) | [docs/api-contract.md](docs/api-contract.md) | Контракт API |
+| Документація (ЛР-9) | [docs/storybook-ui.md](docs/storybook-ui.md) | UI Документація (Storybook) |
+| Документація (ЛР-9) | [docs/ci-cd-docs.md](docs/ci-cd-docs.md) | Процес CI/CD |
+| Документація (ЛР-9) | [docs/definition-of-done.md](docs/definition-of-done.md) | Definition of Done |
 
 ## Single Source of Truth
 
