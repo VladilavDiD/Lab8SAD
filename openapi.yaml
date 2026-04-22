@@ -1,0 +1,94 @@
+openapi: 3.0.3
+info:
+  title: Learning Platform API
+  description: API для онлайн-платформи навчання (автентифікація та управління курсами).
+  version: 1.0.0
+servers:
+  - url: https://api.learning-platform.com/v1
+    description: Production сервер
+paths:
+  /api/courses:
+    get:
+      summary: Отримання каталогу курсів
+      tags:
+        - Courses
+      responses:
+        '200':
+          description: Успішне отримання списку курсів
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Course'
+    post:
+      summary: Створення нового курсу (викладач)
+      tags:
+        - Courses
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CourseInput'
+      responses:
+        '201':
+          description: Курс успішно створено
+        '401':
+          description: Неавторизований доступ
+  /api/courses/{id}:
+    get:
+      summary: Отримання деталей курсу
+      tags:
+        - Courses
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Деталі курсу
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Course'
+        '404':
+          description: Курс не знайдено
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Course:
+      type: object
+      properties:
+        id:
+          type: string
+          example: "123e4567-e89b-12d3-a456-426614174000"
+        title:
+          type: string
+          example: "Основи архітектури ПЗ"
+        description:
+          type: string
+          example: "Базовий курс з проектування систем."
+        price:
+          type: number
+          example: 1500.00
+    CourseInput:
+      type: object
+      required:
+        - title
+        - price
+      properties:
+        title:
+          type: string
+        description:
+          type: string
+        price:
+          type: number
