@@ -27,10 +27,10 @@ nav:
   - Для розробників:
     - Онбординг: developer/onboarding.md
   - Документація (ЛР-9):
-    - Контракт API: api-contract.md
-    - UI Документація: storybook-ui.md
-    - CI/CD: ci-cd-docs.md
-    - Definition of Done: definition-of-done.md
+    - Контракт API: docs/api-contract.md
+    - UI Документація: docs/storybook-ui.md
+    - CI/CD: docs/ci-cd-docs.md
+    - Definition of Done: docs/definition-of-done.md
 
 markdown_extensions:
   - tables
